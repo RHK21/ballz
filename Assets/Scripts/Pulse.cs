@@ -24,8 +24,20 @@ public class Pulse : MonoBehaviour
     {
         if (hasPressed == false)
         {
-            bc.center = new Vector3(cannonAngleSides, cannonAngleUp, cannonforce/10);
+            bc.center = new Vector3(cannonAngleSides, cannonAngleUp, cannonforce/5);
 
+            if (Keyboard.current.rKey.wasPressedThisFrame)
+            {
+                cannonforce = cannonforce + 1f;
+                Debug.Log(cannonforce);
+               
+            }
+            if (Keyboard.current.fKey.wasPressedThisFrame)
+            {
+                cannonforce = cannonforce - 1f;
+                Debug.Log(cannonforce);
+
+            }
             if (Keyboard.current.dKey.wasPressedThisFrame)
             {
                 cannonAngleSides = cannonAngleSides + 0.2f;
