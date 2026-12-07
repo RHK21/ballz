@@ -4,18 +4,16 @@ using UnityEngine.UIElements;
 
 public class Pulse : MonoBehaviour
 {
-    public GameObject arrow;
     public float avirodinami = 1f;
     public float cannonAngleUp = 3;
     public float cannonAngleSides;
     private Rigidbody rb;
     private bool hasPressed = false;
     public float cannonforce = 10f;
-    private Transform tr;
+    private BoxCollider bc;
     void Start()
     {
-        
-        tr = arrow.GetComponent<Transform>();
+        bc = GetComponent<BoxCollider>();
         rb = GetComponent<Rigidbody>();
         rb.useGravity = false;
        
@@ -26,7 +24,7 @@ public class Pulse : MonoBehaviour
     {
         if (hasPressed == false)
         {
-            tr.position = new Vector3(cannonAngleSides, cannonAngleUp, cannonforce / 5);
+            bc.center = new Vector3(cannonAngleSides, cannonAngleUp, cannonforce/5);
 
             if (Keyboard.current.rKey.wasPressedThisFrame)
             {
