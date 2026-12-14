@@ -10,17 +10,16 @@ public class Pulse : MonoBehaviour
     public float cannonAngleSides;
     private Rigidbody rb;
     private bool hasPressed = false;
-    public float cannonforce = 10f;
+    public float cannonforce = 3f;
     private Transform tr;
     public float arrowRotation = 1f;
     public float arrowMovement = 1f;
+
     void Start()
     {
-
         tr = arrow.GetComponent<Transform>();
         rb = GetComponent<Rigidbody>();
         rb.useGravity = false;
-
     }
 
     // Update is called once per frame
@@ -29,20 +28,7 @@ public class Pulse : MonoBehaviour
         if (hasPressed == false)
         {
 
-            if (Keyboard.current.rKey.isPressed)
-            {
-
-                cannonforce = cannonforce + 1f;
-                Debug.Log(cannonforce);
-
-            }
-            if (Keyboard.current.fKey.isPressed)
-            {
-
-                cannonforce = cannonforce - 1f;
-                Debug.Log(cannonforce);
-
-            }
+            
             if (Keyboard.current.dKey.isPressed)
             {
 
@@ -79,6 +65,28 @@ public class Pulse : MonoBehaviour
     {
         if (hasPressed == false)
         {
+            if (cannonforce < 0f)
+            {
+                cannonforce = 0f;
+            }
+                if (cannonforce > 14f)
+            {
+                cannonforce = 15f;
+            }
+            if (Keyboard.current.rKey.wasPressedThisFrame)
+            {
+
+                cannonforce = cannonforce + 1f;
+                Debug.Log(cannonforce);
+
+            }
+            if (Keyboard.current.fKey.wasPressedThisFrame)
+            {
+
+                cannonforce = cannonforce - 1f;
+                Debug.Log(cannonforce);
+
+            }
             if (Keyboard.current.spaceKey.wasPressedThisFrame)
             {
                 rb.AddForce(new Vector3(cannonAngleSides, cannonAngleUp, 0f) * cannonforce, ForceMode.Impulse);

@@ -4,10 +4,12 @@ using UnityEngine;
 
 public class GoalPoints : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public bool Arrived = false;
+    public GameObject mainUi;
+    public TimerAndPoints timerPoints;
     void Start()
     {
-        
+        TimerAndPoints timerPoints = mainUi.GetComponent<TimerAndPoints>();
     }
 
     private void OnTriggerEnter(Collider collision)
@@ -18,7 +20,10 @@ public class GoalPoints : MonoBehaviour
             collision.gameObject.GetComponent<Rigidbody>().constraints =
                 RigidbodyConstraints.FreezePositionX | RigidbodyConstraints.FreezePositionZ | RigidbodyConstraints.FreezeRotationX | RigidbodyConstraints.FreezeRotationZ;
             Debug.Log("You've Reached The Bottom!");
+            Arrived = true;
+            timerPoints.wasPressed = false;
         }
+        
     }
 
 
