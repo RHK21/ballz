@@ -7635,6 +7635,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1685339003}
   - component: {fileID: 1685339002}
+  - component: {fileID: 1685339004}
   m_Layer: 0
   m_Name: PointsSystem
   m_TagString: Untagged
@@ -7670,6 +7671,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1685339004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1685339001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf11e7d152bbb11439d2a66a29a71198, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PointCounter
+  pointHUD: {fileID: 1685339002}
+  goal: {fileID: 842818347}
 --- !u!1 &1772708463
 GameObject:
   m_ObjectHideFlags: 0
@@ -8810,20 +8825,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5215454481513949722, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
-      propertyPath: Smallbounce
-      value: 
-      objectReference: {fileID: 8300000, guid: 63a4135ba84ac9f4892a93623eb50f97, type: 3}
-    - target: {fileID: 5215454481513949722, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
-      propertyPath: MaxSpeedForBounce_sound
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 5215454481513949722, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
       propertyPath: MaxSpeedForFallingBall_sound
-      value: -10.8
+      value: -13.08
       objectReference: {fileID: 0}
     - target: {fileID: 6606251620144757938, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
       propertyPath: m_Name
       value: Rubber Ball
+      objectReference: {fileID: 0}
+    - target: {fileID: 7382626848312126165, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
+      propertyPath: Priority
+      value: 140
+      objectReference: {fileID: 0}
+    - target: {fileID: 7382626848312126165, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
+      propertyPath: m_Volume
+      value: 0.188
+      objectReference: {fileID: 0}
+    - target: {fileID: 7382626848312126165, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 92bc32fb8713280418f035dd32e7dc39, type: 3}
+    - target: {fileID: 7382626848312126165, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: 3214113795217132917, guid: f34abf659828e6a40801c5051f004304, type: 2}
+    - target: {fileID: 7382626848312126165, guid: 6f82dbc05be8a1a4287988be5bc336da, type: 3}
+      propertyPath: reverbZoneMixCustomCurve.m_Curve.Array.data[0].value
+      value: 0.59
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
