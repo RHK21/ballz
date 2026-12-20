@@ -10,6 +10,7 @@ public class Pulse : MonoBehaviour
     public float cannonAngleSides;
     private Rigidbody rb;
     private bool hasPressed = false;
+    public bool HasLaunched => hasPressed;
     public float cannonforce = 3f;
     private Transform tr;
     public float arrowRotation = 1f;
