@@ -1,25 +1,32 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
 public class TimerAndPoints : MonoBehaviour
 {
+    public int RecordedTime;
     public bool wasPressed = false;
-    [SerializeField] TextMeshProUGUI txt;
+    public TextMeshProUGUI txt;
     float elapsedTime;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    // Update is called once per frame
+    int centisecond;
+
+    
+
     void Update()
     {
         if (wasPressed == true)
         {
          elapsedTime += Time.deltaTime;
-        int centisecond = Mathf.FloorToInt(elapsedTime * 100);
+       centisecond = Mathf.FloorToInt(elapsedTime * 100);
          txt.text = string.Format("{0:0#:00}", centisecond);
+
+            centisecond = RecordedTime;
         }
+       
+       
         if (Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             wasPressed = true;
         }
     }
+
 }

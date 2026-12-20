@@ -185,6 +185,7 @@ GameObject:
   - component: {fileID: 6237866785405636916}
   - component: {fileID: 140147818403292713}
   - component: {fileID: 2297455480591931247}
+  - component: {fileID: 5215454481513949722}
   m_Layer: 0
   m_Name: PlayerRubber Ball
   m_TagString: Player
@@ -315,7 +316,7 @@ Rigidbody:
   serializedVersion: 5
   m_Mass: 1
   m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_AngularDamping: 0.28
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -353,3 +354,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.24, y: 0.24, z: 0.24}
   m_Center: {x: 0, y: 0, z: 1.33}
+--- !u!114 &5215454481513949722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6606251620144757938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 192d5b99f01d6c240b815237c46d7c29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Boing
+  Ground: {fileID: 8300000, guid: 15d06243c00a5104887d7af33a66d4ee, type: 3}
+  Glass: {fileID: 8300000, guid: 2cbe61c47da2afc4dae8445316b39a74, type: 3}
+  Bouncy_Matirial: {fileID: 8300000, guid: b4ef77d547177544e8fd2d0c1f308904, type: 3}

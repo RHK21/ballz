@@ -22,6 +22,8 @@ public class GoalPoints : MonoBehaviour
             Debug.Log("You've Reached The Bottom!");
             Arrived = true;
             timerPoints.wasPressed = false;
+            
+           
         }
         
     }
